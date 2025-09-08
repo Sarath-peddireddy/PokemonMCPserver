@@ -1,0 +1,22 @@
+[project]
+name = "pokemon-mcp-server"
+version = "0.1.0"
+description = "Pokémon Battle Simulation MCP Server"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp>=0.4.0",
+  "httpx>=0.27.0",
+]
+
+[project.scripts]
+pokemon-mcp-server = "server:main"
+
+[tool.ruff]
+line-length = 100
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
